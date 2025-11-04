@@ -17,10 +17,6 @@ pdf-compress() {
     
     while [ "$1" != "" ]; do
         case $1 in
-            -h | --help)
-                print_usage
-                return 0
-                ;;
             -q | --quality)
                 shift
                 if [[ $1 =~ ^[0-9]+$ ]] ; then
